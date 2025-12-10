@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather | NAVEA</title>
+    
+    <link rel="stylesheet" href="../style.css" /> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLMDJqLwWdZfKjVIXgWJmIe/WcWj+r7XJ8U+1B5uO6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" type="image/png" href="image/logo1.png"> 
+</head>
+<body class="map-body-bg">
+    
+    <input type="checkbox" id="menu-toggle" aria-hidden="true" />
+    <div class="sidebar" aria-hidden="true">
+        <ul class="sidebar-nav">
+            <li><a href="../index.html">Home</a></li>
+            
+            <li class="sidebar-dropdown-parent">
+                <input type="checkbox" id="info-drop" class="dropdown-check" aria-hidden="true" />
+                <label for="info-drop" class="sidebar-dropbtn" role="button" aria-expanded="false">Information ▾</label>
+                <ul class="sidebar-dropdown-menu" aria-label="Information submenu">
+                    <li><a href="map.html">Map</a></li>
+                    <li><a href="history.html">History</a></li>
+                    <li><a href="opening_hours.html">Opening Hours</a></li>
+                </ul>
+            </li>
+
+            <li><a href="weather.html">Weather</a></li>
+            
+            <li class="sidebar-dropdown-parent">
+                <input type="checkbox" id="community-drop" class="dropdown-check" aria-hidden="true" />
+                <label for="community-drop" class="sidebar-dropbtn" role="button" aria-expanded="false">Community ▾</label>
+                <ul class="sidebar-dropdown-menu" aria-label="Community submenu">
+                    <li><a href="news_updates.html">News & Updates</a></li>
+                    <li><a href="#">Blogs</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="feedbacks.html">Feedbacks</a></li>
+                </ul>
+            </li>
+
+            <li><a href="donation.html">Donation</a></li>
+            <li><a href="contact_us.html">Contact</a></li>
+            <li><a href="about_us.html">About Us</a></li>
+            <li><a href="#" class="sidebar-signup-btn">Sign Up</a></li>
+        </ul>
+    </div>
+    
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <img src="../image/logo1.png" alt="Park Logo" />
+
+        <a href="#" class="signup-btn">Sign Up</a>
+
+        <label for="menu-toggle" class="menu-btn" aria-label="Toggle navigation" tabindex="0">
+            <span class="icon-bar" aria-hidden="true"></span>
+            <span class="icon-bar" aria-hidden="true"></span>
+            <span class="icon-bar" aria-hidden="true"></span>
+        </label>
+
+        <ul class="nav-links" role="menubar" aria-label="Primary links">
+            <li role="none"><a href="index.html" role="menuitem">Home</a></li>
+
+            <li class="dropdown" role="none" aria-haspopup="true">
+                <a href="#" class="dropbtn" role="menuitem" aria-expanded="false">Information ▾</a>
+                <div class="dropdown-content" role="menu" aria-label="Information">
+                    <a href="map.html" role="menuitem">Map</a>
+                    <a href="history.html" role="menuitem">History</a>
+                    <a href="opening_hours.html" role="menuitem">Opening Hours</a>
+                </div>
+            </li>
+            
+            <li role="none"><a href="weather.html" role="menuitem">Weather</a></li>
+            
+            <li class="dropdown" role="none" aria-haspopup="true">
+                <a href="#" class="dropbtn" role="menuitem" aria-expanded="false">Community ▾</a>
+                <div class="dropdown-content" role="menu" aria-label="Community">
+                    <a href="news_updates.html" role="menuitem">News & Updates</a>
+                    <a href="#" role="menuitem">Blogs & Vlogs</a>
+                    <a href="gallery.html" role="menuitem">Gallery</a>
+                    <a href="feedbacks.html" role="menuitem">Feedbacks</a>
+                </div>
+            </li>
+
+            <li role="none"><a href="donation.html" role="menuitem">Donation</a></li>
+            <li role="none"><a href="contact_us.html" role="menuitem">Contact</a></li>
+            <li role="none"><a href="about_us.html" role="menuitem">About Us</a></li>
+        </ul>
+    </nav>
+    <main>
+    <div class="weather-page-container">
+        <h1>Today's Weather for Kan Taw Gyi Park</h1>
+        <p class="intro-text">Current conditions in Taungoo as of 8:00 PM, December 6, 2025 (Local Time). This information is manually updated.</p>
+
+        <div class="weather-report-card">
+            
+            <div class="current-temp-box">
+                <span class="current-temp">74°F</span>
+                <span class="condition">Clear</span>
+            </div>
+
+            <table class="weather-details-table">
+                <thead>
+                    <tr>
+                        <th colspan="2">Today's Details</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><i class="fas fa-temperature-three-quarters"></i> Feels Like</td>
+                        <td>78°F</td>
+                    </tr>
+                    <tr>
+                        <td><i class="fas fa-sun"></i> Daytime High</td>
+                        <td>87°F</td>
+                    </tr>
+                    <tr>
+                        <td><i class="fas fa-moon"></i> Nighttime Low</td>
+                        <td>66°F</td>
+                    </tr>
+                    <tr>
+                        <td><i class="fas fa-wind"></i> Wind</td>
+                        <td>3 mph (N)</td>
+                    </tr>
+                    <tr>
+                        <td><i class="fas fa-tint"></i> Humidity</td>
+                        <td>76%</td>
+                    </tr>
+                    <tr>
+                        <td><i class="fas fa-cloud-rain"></i> Chance of Rain</td>
+                        <td>0%</td>
+                    </tr>
+                    <tr>
+                        <td><i class="fas fa-sun-haze"></i> UV Index</td>
+                        <td>0 (Low)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <section class="weather-notes">
+            <h2>Park Weather Notes & Safety Tips</h2>
+            <div class="tip-box">
+                <h3><i class="fas fa-umbrella"></i> Rain Policy</h3>
+                <p>Most trails remain open in light rain. However, the **Bamboo Forest Trail** and **Upper Lagoon Walk** may close temporarily during heavy rainfall due to slippery surfaces and flash flood risks.</p>
+            </div>
+            
+            <div class="tip-box">
+                <h3><i class="fas fa-sun"></i> High Heat/UV Warning</h3>
+                <p>During the hot season (March–May), temperatures can exceed 38°C (100°F). Please carry **extra water**, wear a hat, and plan strenuous activities for the early morning or late afternoon.</p>
+            </div>
+            
+            <div class="tip-box">
+                <h3><i class="fas fa-wind"></i> Wind Advisory</h3>
+                <p>If wind speeds exceed 30 mph, the **boat rentals** will be suspended for visitor safety. Please check with the Visitor Center.</p>
+            </div>
+        </section>
+        
+    </div>
+</main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="map.html">Map</a></li>
+                    <li><a href="opening_hours.html">Opening Hours</a></li>
+                    <li><a href="donation.html">Donation</a></li>
+                    <li><a href="contact_us.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+                <p class="copyright">© 2025. All Rights Reserved By Kan Taw Gyi Park Website</p>
+            </div>
+            <div class="footer-column contact-info">
+                <h3>Get In Touch</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Taungoo, Bago Region, Myanmar</p>
+                <p><i class="fas fa-phone"></i> +95 123 456 789</p>
+                <p><i class="fas fa-envelope"></i>kantawgyipark@gmail.com</p>
+            </div>
+        </div>
+    </footer>
+    </body>
+</html>

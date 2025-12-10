@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Park Events Calendar | NAVEA</title>
+        <link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-M9M9H2r04QLbT8dQw2qb2HiYV0RcIu4xE9O+V1Yx2GVvfmVcNyjHsuCuhJp6/X8wSruYcaA022M7IbN2rE9R1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+    <link rel="icon" type="image/png" href="../image/logo1.png"> 
+</head>
+
+<body>
+
+    <input type="checkbox" id="menu-toggle" aria-hidden="true">
+    <div class="sidebar" aria-hidden="true">
+        <ul class="sidebar-nav">
+            <li><a href="index.html">Home</a></li>
+            
+            <li class="sidebar-dropdown-parent">
+                <input type="checkbox" id="info-drop" class="dropdown-check" aria-hidden="true">
+                <label for="info-drop" class="sidebar-dropbtn" role="button" aria-expanded="false">Information ▾</label>
+                <ul class="sidebar-dropdown-menu" aria-label="Information submenu">
+                    <li><a href="map.html">Map</a></li>
+                    <li><a href="history.html">History</a></li>
+                    <li><a href="opening_hours.html">Opening Hours</a></li>
+                </ul>
+            </li>
+
+            <li><a href="weather.html">Weather</a></li>
+            
+            <li class="sidebar-dropdown-parent">
+                <input type="checkbox" id="community-drop" class="dropdown-check" aria-hidden="true" />
+                <label for="community-drop" class="sidebar-dropbtn" role="button" aria-expanded="false">Community ▾</label>
+                <ul class="sidebar-dropdown-menu" aria-label="Community submenu">
+                    <li><a href="news_updates.html">News & Updates</a></li>
+                    <li><a href="#">Blogs</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="feedbacks.html">Feedbacks</a></li>
+                </ul>
+            </li>
+
+            <li><a href="#">Donation+/</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#" class="sidebar-signup-btn">Sign Up</a></li>
+        </ul>
+    </div>
+    
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <img src="../image/logo1.png" alt="Park Logo" />
+
+        <a href="#" class="signup-btn">Sign Up</a>
+
+        <label for="menu-toggle" class="menu-btn" aria-label="Toggle navigation" tabindex="0">
+            <span class="icon-bar" aria-hidden="true"></span>
+            <span class="icon-bar" aria-hidden="true"></span>
+            <span class="icon-bar" aria-hidden="true"></span>
+        </label>
+
+        <ul class="nav-links" role="menubar" aria-label="Primary links">
+            <li role="none"><a href="index.html" role="menuitem">Home</a></li> <li class="dropdown" role="none" aria-haspopup="true">
+                <a href="#" class="dropbtn" role="menuitem" aria-expanded="false">Information ▾</a>
+                <div class="dropdown-content" role="menu" aria-label="Information">
+                    <a href="map.html" role="menuitem">Map</a>
+                    <a href="history.html" role="menuitem">History</a>
+                    <a href="opening_hours.html" role="menuitem">Opening Hours</a>
+                </div>
+            </li>
+            
+            <li role="none"><a href="weather.html" role="menuitem">Weather</a></li> <li class="dropdown" role="none" aria-haspopup="true">
+                <a href="#" class="dropbtn" role="menuitem" aria-expanded="false">Community ▾</a>
+                <div class="dropdown-content" role="menu" aria-label="Community">
+                    <a href="news_updates.html" role="menuitem">News & Updates</a>
+                    <a href="#" role="menuitem">Blogs & Vlogs</a>
+                    <a href="gallery.html" role="menuitem">Gallery</a>
+                    <a href="feedbacks.html" role="menuitem">Feedbacks</a>
+                </div>
+            </li>
+
+            <li role="none"><a href="donation.html" role="menuitem">Donation</a></li>
+            <li role="none"><a href="contact_us.html" role="menuitem">Contact</a></li>
+            <li role="none"><a href="about_us.html" role="menuitem">About Us</a></li>
+        </ul>
+    </nav>
+
+    <header class="events-header">
+        <h1>Community Park Events</h1>
+        <p>Click on a date to see activities happening in the park.</p>
+    </header>
+
+    <section class="calendar-container">
+
+        <div class="calendar">
+            <div class="calendar-header">
+                <h2>December 2025</h2>
+            </div>
+
+            <div class="calendar-grid">
+                <div class="day-name">Sun</div>
+                <div class="day-name">Mon</div>
+                <div class="day-name">Tue</div>
+                <div class="day-name">Wed</div>
+                <div class="day-name">Thu</div>
+                <div class="day-name">Fri</div>
+                <div class="day-name">Sat</div>
+
+                <div class="day empty"></div>
+                <div class="day">1</div>
+                <div class="day event" data-event="Tree Planting Day at 9 AM">2</div>
+                <div class="day">3</div>
+                <div class="day">4</div>
+                <div class="day event" data-event="Park Cleanup at 7:30 AM">5</div>
+                <div class="day">6</div>
+
+                <div class="day">7</div>
+                <div class="day event" data-event="Outdoor Yoga at 6 PM">8</div>
+                <div class="day">9</div>
+                <div class="day">10</div>
+                <div class="day">11</div>
+                <div class="day">12</div>
+                <div class="day event" data-event="Kids Fun Day at 4 PM">13</div>
+
+                <div class="day">14</div>
+                <div class="day">15</div>
+                <div class="day event" data-event="Farmer’s Market at 8 AM">16</div>
+                <div class="day">17</div>
+                <div class="day">18</div>
+                <div class="day">19</div>
+                <div class="day">20</div>
+
+                <div class="day">21</div>
+                <div class="day">22</div>
+                <div class="day">23</div>
+                <div class="day event" data-event="Christmas Picnic Day at 5 PM">24</div>
+                <div class="day">25</div>
+                <div class="day">26</div>
+                <div class="day">27</div>
+
+                <div class="day">28</div>
+                <div class="day">29</div>
+                <div class="day event" data-event="Year-End Music Night at 7 PM">30</div>
+                <div class="day">31</div>
+            </div>
+        </div>
+
+        <div class="event-info">
+            <h3>Event Details</h3>
+            <p id="event-details">Click a highlighted date to see the event details.</p>
+        </div>
+
+    </section>
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="map.html">Map</a></li>
+                    <li><a href="opening_hours.html">Opening Hours</a></li>
+                    <li><a href="donation.html">Donation</a></li>
+                    <li><a href="contact_us.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+                <p class="copyright">&copy; 2025. All Rights Reserved By Kan Taw Gyi Park Website</p>
+            </div>
+            <div class="footer-column contact-info">
+                <h3>Get In Touch</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Taungoo, Bago Region, Myanmar</p>
+                <p><i class="fas fa-phone"></i> +95 123 456 789</p>
+                <p><i class="fas fa-envelope"></i>kantawgyipark@gmail.com</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const days = document.querySelectorAll(".day.event");
+        const info = document.getElementById("event-details");
+
+        days.forEach(day => {
+            day.addEventListener("click", () => {
+                info.textContent = day.dataset.event;
+            });
+        });
+    </script>
+
+</body>
+</html>

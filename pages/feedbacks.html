@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Feedback | NAVEA</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-M9M9H2r04QLbT8dQw2qb2HiYV0RcIu4xE9O+V1Yx2GVvfmVcNyjHsuCuhJp6/X8wSruYcaA022M7IbN2rE9R1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="icon" type="image/png" href="../image/logo1.png"> 
+</head>
+<body>
+<header>Share Your Feedback</header>
+<div class="container">
+    <div class="feedback-form-section">
+        <h2>We Value Your Input</h2>
+        <p style="text-align: center; color: #555; margin-bottom: 30px;">
+            Whether it's about the park's facilities, our community events, or suggestions for this website, we'd love to hear from you! Your feedback helps us grow and improve our shared space.
+        </p>
+
+        <form>
+            <div class="form-group">
+                <label for="name">Your Name (Optional)</label>
+                <input type="text" id="name" name="name" placeholder="John Doe">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address (For follow-up, optional)</label>
+                <input type="email" id="email" name="email" placeholder="youremail@example.com">
+            </div>
+
+            <div class="form-group rating-group">
+                <label for="rating" style="margin-bottom: 15px; font-size: 1.1em;">Overall Rating of the Park/Website Experience</label>
+                <div class="star-rating">
+                    <input type="radio" id="star5" name="rating" value="5" required /><label for="star5" title="Amazing">★</label>
+                    <input type="radio" id="star4" name="rating" value="4" /><label for="star4" title="Very Good">★</label>
+                    <input type="radio" id="star3" name="rating" value="3" /><label for="star3" title="Good">★</label>
+                    <input type="radio" id="star2" name="rating" value="2" /><label for="star2" title="Fair">★</label>
+                    <input type="radio" id="star1" name="rating" value="1" /><label for="star1" title="Poor">★</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="feedback">Your Feedback / Message </label>
+                <textarea id="feedback" name="feedback" required placeholder="Tell us what you think..."></textarea>
+            </div>
+
+            <button type="submit">Submit Feedback</button>
+        </form>
+    </div>
+</div>
+</body>
+</html>

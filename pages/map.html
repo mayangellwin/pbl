@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Map | NAVEA</title>
+    
+    <link rel="stylesheet" href="../style.css" /> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLMDJqLwWdZfKjVIXgWJmIe/WcWj+r7XJ8U+1B5uO6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" type="image/png" href="image/logo1.png"> 
+</head>
+<body class="map-body-bg">
+    <input type="checkbox" id="menu-toggle" aria-hidden="true" />
+    <div class="sidebar" aria-hidden="true">
+        <ul class="sidebar-nav">
+            <li><a href="../index.html">Home</a></li>
+            
+            <li class="sidebar-dropdown-parent">
+                <input type="checkbox" id="info-drop" class="dropdown-check" aria-hidden="true" />
+                <label for="info-drop" class="sidebar-dropbtn" role="button" aria-expanded="false">Information ▾</label>
+                <ul class="sidebar-dropdown-menu" aria-label="Information submenu">
+                    <li><a href="map.html">Map</a></li>
+                    <li><a href="history.html">History</a></li>
+                    <li><a href="opening_hours.html">Opening Hours</a></li>
+                </ul>
+            </li>
+
+            <li><a href="weather.html">Weather</a></li>
+            
+            <li class="sidebar-dropdown-parent">
+                <input type="checkbox" id="community-drop" class="dropdown-check" aria-hidden="true" />
+                <label for="community-drop" class="sidebar-dropbtn" role="button" aria-expanded="false">Community ▾</label>
+                <ul class="sidebar-dropdown-menu" aria-label="Community submenu">
+                    <li><a href="news_updates.html">News & Updates</a></li>
+                    <li><a href="#">Blogs</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="feedbacks.html">Feedbacks</a></li>
+                </ul>
+            </li>
+
+            <li><a href="donation.html">Donation</a></li>
+            <li><a href="contact_us.html">Contact</a></li>
+            <li><a href="about_us.html">About Us</a></li>
+            <li><a href="#" class="sidebar-signup-btn">Sign Up</a></li>
+        </ul>
+    </div>
+    
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <img src="../image/logo1.png" alt="Park Logo" />
+
+        <a href="#" class="signup-btn">Sign Up</a>
+
+        <label for="menu-toggle" class="menu-btn" aria-label="Toggle navigation" tabindex="0">
+            <span class="icon-bar" aria-hidden="true"></span>
+            <span class="icon-bar" aria-hidden="true"></span>
+            <span class="icon-bar" aria-hidden="true"></span>
+        </label>
+
+        <ul class="nav-links" role="menubar" aria-label="Primary links">
+            <li role="none"><a href="index.html" role="menuitem">Home</a></li>
+
+            <li class="dropdown" role="none" aria-haspopup="true">
+                <a href="#" class="dropbtn" role="menuitem" aria-expanded="false">Information ▾</a>
+                <div class="dropdown-content" role="menu" aria-label="Information">
+                    <a href="map.html" role="menuitem">Map</a>
+                    <a href="history.html" role="menuitem">History</a>
+                    <a href="opening_hours.html" role="menuitem">Opening Hours</a>
+                </div>
+            </li>
+            
+            <li role="none"><a href="weather.html" role="menuitem">Weather</a></li>
+            
+            <li class="dropdown" role="none" aria-haspopup="true">
+                <a href="#" class="dropbtn" role="menuitem" aria-expanded="false">Community ▾</a>
+                <div class="dropdown-content" role="menu" aria-label="Community">
+                    <a href="news_updates.html" role="menuitem">News & Updates</a>
+                    <a href="#" role="menuitem">Blogs & Vlogs</a>
+                    <a href="gallery.html" role="menuitem">Gallery</a>
+                    <a href="feedbacks.html" role="menuitem">Feedbacks</a>
+                </div>
+            </li>
+
+            <li role="none"><a href="donation.html" role="menuitem">Donation</a></li>
+            <li role="none"><a href="contact_us.html" role="menuitem">Contact</a></li>
+            <li role="none"><a href="about_us.html" role="menuitem">About Us</a></li>
+        </ul>
+    </nav>
+    
+    <main>
+        <div class="map-container">
+            <h1>Kan Taw Gyi Park Location Map</h1>
+            <div class="address-info">
+                Address: Kan Taw Gyi, Taungoo, Myanmar (Burma)
+            </div>
+            
+            <iframe 
+                class="map-embed"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15252.338517228965!2d96.44754752538965!3d18.94091462057996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30c5e7514300302b%3A0xc3f16d6168936f32!2sKan%20Taw%20Gyi%20Park!5e0!3m2!1sen!2smm!4v1709623862217!5m2!1sen!2smm"
+                width="100%" 
+                height="450" 
+                style="border:0;"
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="map.html">Map</a></li>
+                    <li><a href="opening_hours.html">Opening Hours</a></li>
+                    <li><a href="donation.html">Donation</a></li>
+                    <li><a href="contact_us.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+                <p class="copyright">© 2025. All Rights Reserved By Kan Taw Gyi Park Website</p>
+            </div>
+            <div class="footer-column contact-info">
+                <h3>Get In Touch</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Taungoo, Bago Region, Myanmar</p>
+                <p><i class="fas fa-phone"></i> +95 123 456 789</p>
+                <p><i class="fas fa-envelope"></i>kantawgyipark@gmail.com</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

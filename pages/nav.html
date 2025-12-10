@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Navigation Bar</title>
+    <link rel="stylesheet" href="style.css" /> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <ul class="sidebar-nav">
+            <li><a href="#">Home</a></li>
+            <li class="sidebar-dropdown-parent">
+                <a href="#" class="sidebar-dropbtn">Information ▾</a>
+                <ul class="sidebar-dropdown-menu">
+                    <li><a href="#">Facilities Map</a></li>
+                    <li><a href="#">History & Nature</a></li>
+                    <li><a href="#">Opening Hours</a></li>
+                </ul>
+            </li>
+            <li><a href="#">Weather</a></li>
+            <li class="sidebar-dropdown-parent">
+                <a href="#" class="sidebar-dropbtn">Community ▾</a>
+                <ul class="sidebar-dropdown-menu">
+                    <li><a href="#">News & Updates</a></li>
+                    <li><a href="#">Blogs</a></li>
+                    <li><a href="#">Gallery</a></li>
+                    <li><a href="#">Feedbacks</a></li>
+                </ul>
+            </li>
+            <li><a href="#">Donation</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#" class="sidebar-signup-btn">Sign Up</a></li>
+        </ul>
+    </div>
+    
+    <nav class="navbar">
+        <img src="Media/logo.png" alt="Park Logo">
+        
+        <a href="#" class="signup-btn">Sign Up</a>
+
+        <button class="menu-btn" aria-label="Toggle navigation" data-target=".sidebar">
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+        </button>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+
+            <li class="dropdown">
+                <a href="#" class="dropbtn">Information ▾</a>
+                <div class="dropdown-content">
+                    <a href="map.html">Map</a>
+                    <a href="history.html">History</a>
+                    <a href="#">Opening Hours</a>
+                </div>
+            </li>
+            
+            <li><a href="#">Weather</a></li>
+            
+            <li class="dropdown">
+                <a href="#" class="dropbtn">Community ▾</a>
+                <div class="dropdown-content">
+                    <a href="#">News & Updates</a>
+                    <a href="#">Blogs</a>
+                    <a href="#">Gallery</a>
+                    <a href="#">Feedbacks</a>
+                </div>
+            </li>
+
+            <li><a href="#">Donation</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">About Us</a></li>
+        </ul>
+    </nav>
+
+</body>
+</html>

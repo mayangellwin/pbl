@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>History | NAVEA</title>
+    <link rel="stylesheet" href="../style.css" /> 
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLMDJqLwWdZfKjVIXgWJmIe/WcWj+r7XJ8U+1B5uO6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+
+    <link rel="icon" type="image/png" href="image/logo1.png"> 
+
+    <style>
+        @media (min-width: 1025px) {
+            .navbar .nav-links { display: flex; }
+            .navbar .signup-btn { display: block; }
+            .navbar .menu-btn { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <input type="checkbox" id="menu-toggle" aria-hidden="true" />
+    
+    <div class="sidebar" aria-hidden="true">
+        <ul class="sidebar-nav">
+            <li><a href="index.html">Home</a></li>
+            <li class="sidebar-dropdown-parent">
+                <input type="checkbox" id="info-drop" class="dropdown-check" aria-hidden="true" />
+                <label for="info-drop" class="sidebar-dropbtn" role="button" aria-expanded="false">Information ▾</label>
+                <ul class="sidebar-dropdown-menu" aria-label="Information submenu">
+                    <li><a href="#">Map</a></li>
+                    <li><a href="history.html">History</a></li>
+                    <li><a href="#">Opening Hours</a></li>
+                </ul>
+            </li>
+            <li><a href="#">Weather</a></li>
+            <li class="sidebar-dropdown-parent">
+                <input type="checkbox" id="community-drop" class="dropdown-check" aria-hidden="true" />
+                <label for="community-drop" class="sidebar-dropbtn" role="button" aria-expanded="false">Community ▾</label>
+                <ul class="sidebar-dropdown-menu" aria-label="Community submenu">
+                    <li><a href="#">News & Updates</a></li>
+                    <li><a href="#">Blogs</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="#">Feedbacks</a></li>
+                </ul>
+            </li>
+            <li><a href="#">Donation+/</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#" class="sidebar-signup-btn">Sign Up</a></li>
+        </ul>
+    </div>
+    
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <img src="image/logo1.png" alt="Park Logo" />
+
+        <a href="#" class="signup-btn">Sign Up</a>
+
+        <label for="menu-toggle" class="menu-btn" aria-label="Toggle navigation" tabindex="0">
+            <span class="icon-bar" aria-hidden="true"></span>
+            <span class="icon-bar" aria-hidden="true"></span>
+            <span class="icon-bar" aria-hidden="true"></span>
+        </label>
+
+        <ul class="nav-links" role="menubar" aria-label="Primary links">
+            <li role="none"><a href="index.html" role="menuitem">Home</a></li>
+            <li class="dropdown" role="none" aria-haspopup="true">
+                <a href="#" class="dropbtn" role="menuitem" aria-expanded="false">Information ▾</a>
+                <div class="dropdown-content" role="menu" aria-label="Information">
+                    <a href="#" role="menuitem">Map</a>
+                    <a href="history.html" role="menuitem">History</a>
+                    <a href="#" role="menuitem">Opening Hours</a>
+                </div>
+            </li>
+            <li role="none"><a href="#" role="menuitem">Weather</a></li>
+            <li class="dropdown" role="none" aria-haspopup="true">
+                <a href="#" class="dropbtn" role="menuitem" aria-expanded="false">Community ▾</a>
+                <div class="dropdown-content" role="menu" aria-label="Community">
+                    <a href="#" role="menuitem">News & Updates</a>
+                    <a href="#" role="menuitem">Blogs & Vlogs</a>
+                    <a href="gallery.html" role="menuitem">Gallery</a>
+                    <a href="#" role="menuitem">Feedbacks</a>
+                </div>
+            </li>
+            <li role="none"><a href="#" role="menuitem">Donation</a></li>
+            <li role="none"><a href="#" role="menuitem">Contact</a></li>
+            <li role="none"><a href="#" role="menuitem">About Us</a></li>
+        </ul>
+    </nav>
+    
+    
+    
+        <section class="history-header">
+            <h1>Kan Taw Gyi Park: A Historical Overview</h1>
+            <p>From its 19th-century origins as a vital royal reservoir to its current status as a central public green space, explore the defining eras of the park's development.</p>
+        </section>
+
+        <section class="historical-facts">
+            <div class="fact-card">
+                <i class="fas fa-crown"></i>
+                <h3>Royal City Foundation</h3>
+                <p>The history of this great water is inseparable from the city of Taungoo itself, established circa <b>1510 AD</b>. The lake was conceived as a **Royal Reservoir**.</p>
+            </div>
+            <div class="fact-card">
+                <i class="fas fa-water"></i>
+                <h3>Great Royal Lake</h3>
+                <p>The name <b>"Kan Taw Gyi"</b> literally translates to <b>"Great Royal Lake"</b> in the local language, reflecting its supreme status and purpose—a treasure for the royalty.</p>
+            </div>
+            <div class="fact-card">
+                <i class="fas fa-tree"></i>
+                <h3>Public Stewardship</h3>
+                <p>In the early 20th century, the lake's purpose changed forever. It transitioned from a royal utility to a <b>managed public space</b>, welcoming all citizens.</p>
+            </div>
+        </section>
+        
+        <hr class="modern-divider">
+
+        <section class="detailed-history">
+            <h2>A Deeper Look: The Transformation of Kan Taw Gyi</h2>
+            
+            <div class="history-feature feature-left">
+                <div class="feature-media">
+                    <img src="../image/history2.jpg" alt="Black and white photo of an old bridge and trees at the park.">
+                    <p class="caption">An early 20th-century view, showing the park's natural, undeveloped charm.</p>
+                </div>
+                <div class="feature-text">
+                    <h3>From Royal Water Source to Public Land</h3>
+                    <p>Originally conceived in the mid-19th century, Kan Taw Gyi was not a park but a critical part of the Taungoo kingdom’s infrastructure. It served as a massive, protected reservoir, essential for both drinking water and managing local irrigation. The name "Kan Taw Gyi" itself—meaning <b>Great Royal Lake</b>—speaks to its high status and restricted access during the royal era.</p>
+                    <p>It was only after administrative changes that the land was dedicated to the public, transforming from a purely utilitarian site into a place of <b>leisure and community gathering</b>. Early development focused on simple walking trails, allowing citizens to enjoy the natural beauty previously reserved for royalty.</p>
+                </div>
+            </div>
+            
+            <div class="history-feature feature-right">
+                <div class="feature-text">
+                    <h3>Building the Icons: The Pagoda and Modern Bridges</h3>
+                    <p>The 1970s marked the most ambitious construction period. Following Myanmar's post-independence push for public spaces, funds were allocated to transform the area into a major urban park. The primary goal was the creation of the <b>iconic lakeside pagoda</b> (visible in image/history1.jpg during construction), which instantly became the spiritual and visual centerpiece of the park.</p>
+                    <p>Alongside the pagoda, formal pathways, modern recreational bridges, and landscaped gardens were introduced, replacing simple trails with infrastructure designed for large visitor volumes. This expansion cemented Kan Taw Gyi's status as a key regional attraction, blending natural beauty with cultural landmarks.</p>
+                </div>
+                <div class="feature-media">
+                    <img src="../image/history1.jpg" alt="Construction photo of the main lakeside pagoda being built.">
+                    <p class="caption">The construction of the park's main religious monument in the 1970s.</p>
+                </div>
+            </div>
+            
+            <div class="history-feature feature-left">
+                <div class="feature-media">
+                    <img src="../image/history6.jpg" alt="A ceremony being held by the lake, showing community involvement.">
+                    <p class="caption">The park serves as a location for important religious and cultural ceremonies.</p>
+                </div>
+                <div class="feature-text">
+                    <h3>A Center for Culture and Community</h3>
+                    <p>Today, Kan Taw Gyi is more than just a green space; it is the <b>cultural heart of Taungoo</b>. The park’s large open spaces and its scenic lake setting make it the ideal venue for annual festivals, community celebrations, and important ceremonies, such as water festivals or traditional boat processions. These events emphasize the park’s role as a place for shared heritage and collective memory.</p>
+                    <p>Ongoing initiatives, including ecological preservation and the development of new community facilities, ensure the park continues to evolve while honoring its long history as a vital resource for the Bago Region.</p>
+                </div>
+            </div>
+        </section>
+
+        <hr style="max-width: 1000px; margin: 5rem auto 4rem; border: 0; border-top: 1px solid #ccc;">
+
+        
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Facilities Map</a></li>
+                    <li><a href="#">Opening Hours</a></li>
+                    <li><a href="#">Donation</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+                <p class="copyright">&copy; 2025. All Rights Reserved By Kan Taw Gyi Park Website</p>
+            </div>
+            <div class="footer-column contact-info">
+                <h3>Get In Touch</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Taungoo, Bago Region, Myanmar</p>
+                <p><i class="fas fa-phone"></i> +95 123 456 789</p>
+                <p><i class="fas fa-envelope"></i>kantawgyipark@gmail.com</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
